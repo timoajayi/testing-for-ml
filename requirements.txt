@@ -1,0 +1,11 @@
+click==8.3.2
+datasets==3.6.0
+great_expectations==1.15.2
+jupyter==1.1.1
+matplotlib==3.10.8
+numpy==2.4.4
+pandas==2.3.3
+pytest==8.4.2
+scikit-learn==1.8.0
+skops==0.13.0
+wordcloud==1.9.6
